@@ -37,25 +37,25 @@
         };
 
         left1 {
-            bindings = <&kp PLUS>;
+            bindings = <&kp TAB>;
             key-positions = <4 3>;
             layers = <0 1>;
         };
 
         left2 {
-            bindings = <&kp MINUS>;
+            bindings = <&kp CAPSLOCK>;
             key-positions = <15 14>;
             layers = <0 1>;
         };
 
         left3 {
-            bindings = <&kp SLASH>;
+            bindings = <&none>;
             key-positions = <26 25>;
             layers = <0 1>;
         };
 
         right1 {
-            bindings = <&kp ASTERISK>;
+            bindings = <&none>;
             key-positions = <5 6>;
             layers = <0 1>;
         };
@@ -102,10 +102,10 @@
 
         layer1 {
             bindings = <
-        &kp LG(Z)  &kp LS(LG(Z))  &kp UP     &kp LG(S)  &kp TAB       &trans  &kp N1  &kp N2  &kp N3  &email
-&trans  &kp LG(F)  &kp LEFT       &kp DOWN   &kp RIGHT  &kp CAPSLOCK  &trans  &kp N4  &kp N5  &kp N6  &kp N0  &trans
-        &trans     &kp LG(X)      &kp LG(C)  &kp LG(V)  &trans        &trans  &kp N7  &kp N8  &kp N9  &trans
-                                  &trans     &trans     &trans        &trans  &trans  &trans
+        &kp LG(Z)  &kp LS(LG(Z))  &kp UP     &kp LG(S)  &kp PLUS   &kp ASTERISK  &kp N1  &kp N2  &kp N3  &email
+&trans  &kp LG(F)  &kp LEFT       &kp DOWN   &kp RIGHT  &kp MINUS  &kp SLASH     &kp N4  &kp N5  &kp N6  &kp N0  &trans
+        &trans     &kp LG(X)      &kp LG(C)  &kp LG(V)  &trans     &trans        &kp N7  &kp N8  &kp N9  &trans
+                                  &trans     &trans     &trans     &trans        &trans  &trans
             >;
         };
 
