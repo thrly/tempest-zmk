@@ -102,10 +102,10 @@
 
         layer1 {
             bindings = <
-        &kp LG(Z)  &kp LS(LG(Z))  &kp UP     &kp LG(S)  &kp PLUS   &kp ASTERISK  &kp N1  &kp N2  &kp N3  &email
-&trans  &kp LG(F)  &kp LEFT       &kp DOWN   &kp RIGHT  &kp MINUS  &kp SLASH     &kp N4  &kp N5  &kp N6  &kp N0  &trans
-        &trans     &kp LG(X)      &kp LG(C)  &kp LG(V)  &trans     &trans        &kp N7  &kp N8  &kp N9  &trans
-                                  &trans     &trans     &trans     &trans        &trans  &trans
+        &kp LG(Z)              &kp LS(LG(Z))  &kp UP     &kp LG(S)  &kp PLUS                &kp ASTERISK    &kp N1  &kp N2  &kp N3  &email
+&trans  &kp LG(F)              &kp LEFT       &kp DOWN   &kp RIGHT  &mt UNDERSCORE MINUS    &kp SLASH       &kp N4  &kp N5  &kp N6  &kp N0  &trans
+        &kp LG(LS(NUMBER_4))   &kp LG(X)      &kp LG(C)  &kp LG(V)  &trans                  &kp PERCENT     &kp N7  &kp N8  &kp N9  &trans
+                                              &trans     &trans     &trans                  &trans          &trans  &trans
             >;
         };
 
@@ -120,10 +120,10 @@
 
         resetboot {
             bindings = <
-        &trans      &trans  &bootloader     &trans  &kp LG(LS(NUMBER_4))  &trans  &trans  &bootloader  &trans  &trans
-&trans  &sys_reset  &trans  &trans          &trans  &trans                &trans  &trans  &trans       &trans  &sys_reset  &trans
-        &trans      &trans  &bt BT_CLR_ALL  &trans  &trans                &trans  &trans  &trans       &trans  &trans
-                            &trans          &trans  &trans                &trans  &trans  &trans
+        &sys_reset      &trans  &trans    &trans  &trans        &sys_reset   &trans  &trans  &trans  &trans
+&trans  &bootloader     &trans  &trans    &trans  &trans        &bootloader  &trans  &trans  &trans  &trans  &trans
+        &bt BT_CLR_ALL  &trans  &trans    &trans  &trans        &trans       &trans  &trans  &trans  &trans
+                                &trans    &trans  &trans        &trans       &trans  &trans
             >;
         };
     };
